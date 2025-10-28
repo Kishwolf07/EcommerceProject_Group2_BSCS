@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ONEFIT | WISHLIST</title>
+  <link rel="stylesheet" href="../bootstrap-5.3.8-dist/css/bootstrap.min.css" />
+  <link rel="stylesheet" href="../WISHLIST/wishliststyle.css" />
+</head>
+<body class="bg-light">
+
+  <div class="sticky-header">
+    <header class="text-center py-3 position-relative bg-dark shadow-sm">
+      <a href="../index.html" class="text-decoration-none">
+        <h1 class="brand-name m-0">
+          <span class="one">ONE</span><span class="fit">FIT</span>
+        </h1>
+      </a>
+
+      <div class="cart-container position-absolute top-0 end-0 mt-3 me-4">
+        <a href="../CART/cart.html">
+          <img src="../CART/carticon.png" alt="Cart" class="cart-icon" width="32" height="32">
+          <span class="cart-count" id="cart-count">0</span>
+        </a>
+      </div>
+    </header>
+
+    <ul class="nav justify-content-center border-bottom py-2 bg-white shadow-sm">
+      <li class="nav-item"><a class="nav-link text-dark fw-semibold" href="../index.html">HOME</a></li>
+      <li class="nav-item"><a class="nav-link text-dark fw-semibold" href="../NIKE/Nike.html">PRODUCT</a></li>
+      <li class="nav-item"><a class="nav-link text-dark fw-semibold" href="../CART/cart.html">VIEWCART</a></li>
+      <li class="nav-item"><a class="nav-link text-dark fw-semibold active" href="../WISHLIST/wishlist.html">WISHLIST</a></li>
+      
+    </ul>
+  </div>
+
+  <div class="container py-5">
+    <div class="row" id="wishlistContainer">A
+      <!-- Wishlist items will be inserted here -->
+    </div>
+  </div>
+
+  <div id="cart-alert" class="wishlist-alert" style="display:none;"></div>
+
+  <!-- Modal-->
+  <div class="modal fade" id="productModal" tabindex="-1" aria-labelledby="productModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-centered">
+      <div class="modal-content border-0 shadow-lg">
+        <div class="modal-header text-white bg-dark">
+          <h5 class="modal-title" id="productModalLabel">Add to Cart</h5>
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+        </div>
+        <div class="modal-body d-flex flex-column flex-md-row gap-4">
+          <img id="modal-img" src="" class="img-fluid rounded modal-img" alt="Product">
+          <div class="modal-details flex-fill">
+            <h4 id="modal-title" class="fw-bold"></h4>
+            <p id="modal-price" class="text-muted fw-semibold"></p>
+            <p id="modal-description" class="text-secondary small mt-2"></p>
+
+            
+            <div class="mb-3">
+              <label class="fw-bold d-block mb-1">Color</label>
+              <div class="btn-group" role="group" data-type="color">
+                <button type="button" class="btn btn-outline-secondary">White</button>
+                <button type="button" class="btn btn-outline-secondary">Black</button>
+                <button type="button" class="btn btn-outline-secondary">Gray</button>
+                <button type="button" class="btn btn-outline-secondary">Khaki</button>
+              </div>
+            </div>
+
+            <div class="mb-3">
+              <label class="fw-bold d-block mb-1">Size</label>
+              <div class="btn-group" role="group" data-type="size">
+                <button type="button" class="btn btn-outline-secondary">M</button>
+                <button type="button" class="btn btn-outline-secondary">L</button>
+                <button type="button" class="btn btn-outline-secondary">XL</button>
+                <button type="button" class="btn btn-outline-secondary">XXL</button>
+              </div>
+            </div>
+
+            <div class="d-flex align-items-center mb-3">
+              <label class="fw-bold me-3 mb-0">Quantity</label>
+              <button class="btn btn-dark btn-sm me-2" id="decrease">−</button>
+              <span id="quantity" class="fw-semibold">1</span>
+              <button class="btn btn-dark btn-sm ms-2" id="increase">+</button>
+            </div>
+
+            <button id="confirm-add" class="btn btn-dark w-100 mt-2">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="../bootstrap-5.3.8-dist/js/bootstrap.bundle.min.js"></script>
+  <script src="../WISHLIST/wishlistscript.js"></script>
+</body>
+</html>

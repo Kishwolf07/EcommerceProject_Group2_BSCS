@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ONEFIT</title>
+
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+  <link rel="stylesheet" href="bootstrap-5.3.8-dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-light">
+
+  <div class="sticky-header">
+    <header class="text-center py-3 position-relative">
+      <a href="../ONEFIT/index.html" class="text-decoration-none">
+        <h1 class="brand-name m-0">
+          <span class="one">ONE</span><span class="fit">FIT</span>
+        </h1>
+      </a>
+
+      <div class="cart-container position-absolute top-0 end-0 mt-3 me-4">
+        <a href="../ONEFIT/CART/cart.html"> 
+          <img src="../ONEFIT/CART/carticon.png" alt="Cart" class="cart-icon" width="32" height="32">
+          <span class="cart-count" id="cart-count">0</span>
+        </a>
+      </div>
+    </header>
+
+    <ul class="nav justify-content-center border-bottom py-2 bg-white shadow-sm">
+      <li class="nav-item"><a class="nav-link text-dark fw-semibold" href="../ONEFIT/index.html">HOME</a></li>
+      <li class="nav-item"><a class="nav-link text-dark fw-semibold" href="../ONEFIT/NIKE/Nike.html">PRODUCT</a></li>
+      <li class="nav-item"><a class="nav-link text-dark fw-semibold" href="../ONEFIT/CART/cart.html">VIEWCART</a></li>
+      <li class="nav-item"><a class="nav-link text-dark fw-semibold" href="../ONEFIT/WISHLIST/wishlist.html">WISHLIST</a></li>
+    </ul>
+ </div>
+
+
+  <section class="welcome-section container py-5">
+    <div class="row align-items-center justify-content-center text-center text-md-start">
+      <div class="col-md-5 mb-4 mb-md-0 text-center">
+        <img src="../ONEFIT/IMAGES/Model1.jfif" alt="OneFit Model" class="img-fluid rounded shadow-sm">
+      </div>
+      <div class="col-md-6">
+        <h2 class="fw-bold mb-2">Welcome to <span class="text-dark">OneFit</span></h2>
+        <p class="text-muted fs-5 mb-4">— Everyday Style. Effortless Fit.</p>
+        <a href="../ONEFIT/NIKE/Nike.html" class="btn btn-dark px-4 py-2 fw-semibold mb-3">SHOP NOW</a>
+        <h6 class="text-muted small mt-3 mb-0">
+          Explore our collection for men and women — made for life in motion.
+        </p>
+      </div>
+    </div>
+  </section>
+
+ 
+  <section class="py-5">
+    <h3>Style Inspiration</h3>
+  <div id="carouselExampleSlidesOnly" class="carousel slide" data-bs-ride="carousel" data-bs-interval="3000">
+    <div class="carousel-inner">
+      <div class="carousel-item active">
+        <img src="../ONEFIT/IMAGES/styles2.png" class="d-block w-100" alt="Slide 1">
+      </div>
+      <div class="carousel-item">
+        <img src="../ONEFIT/IMAGES/styles.png" class="d-block w-100" alt="Slide 2">
+      </div>
+      <div class="carousel-item">
+        <img src="../ONEFIT/IMAGES/styles3.png" class="d-block w-100" alt="Slide 3">
+      </div>
+    </div>
+  </div>
+</section>
+
+
+  <section class="container-fluid mt-4">
+    <h3 class="text-center mb-3 sales-title">ONEFIT SALES PRODUCTS</h3>
+    <div class="product-scroll px-3">
+
+      <div class="product-card card">
+        <i class="bi bi-heart wishlist-icon position-absolute top-0 end-0 m-2"></i>
+        <img src="IMAGES/PUMA/Puma Vintage Mens Tracksuit Top Jacket Windbreaker.jpg" class="card-img-top" alt="Nike Hoodie">
+        <div class="card-body text-center">
+          <h5 class="card-title">Vintage Mens Tracksuit Top Jacket Windbreaker</h5>
+          <p class="card-text fw-bold">₱1200</p>
+           <p class="product-desc d-none">Puma Vintage Men’s Tracksuit Top Jacket Windbreaker Retro-inspired windbreaker with bold Puma detailing — a lightweight layer for that classic athletic vibe.</p>
+          <button class="add-to-cart">Add to Cart</button>
+        </div>
+      </div>
+
+      <div class="product-card card">
+        <i class="bi bi-heart wishlist-icon position-absolute top-0 end-0 m-2"></i>
+        <img src="IMAGES/NIKE/Vintage Nike Crewneck 90s Unisex.jpg" class="card-img-top" alt="Nike Hoodie">
+        <div class="card-body text-center">
+          <h5 class="card-title">Vintage Nike Crewneck 90s Unisex</h5>
+          <p class="card-text fw-bold">₱1000</p>
+          <button class="add-to-cart">Add to Cart</button>
+        </div>
+      </div>
+
+      <div class="product-card card text-center">
+        <i class="bi bi-heart wishlist-icon position-absolute top-0 end-0 m-2"></i>
+        <img src="IMAGES/NIKE/Y2k vintage Nike windbreaker Unisex.jpg" class="card-img-top" alt="Nike Hoodie">
+        <div class="card-body">
+          <h5 class="card-title">Y2k vintage Nike windbreaker Unisex</h5>
+          <p class="card-text fw-bold">₱1200</p>
+           <p class="product-desc d-none"></p>
+          <div class="d-flex justify-content-center align-items-center gap-2">
+            <button class="add-to-cart btn btn-dark">Add to Cart</button>         
+          </div>
+        </div>
+      </div>
+
+
+      <div class="product-card card">
+        <i class="bi bi-heart wishlist-icon position-absolute top-0 end-0 m-2"></i>
+        <img src="IMAGES/PUMA/Puma Jersey Style Unisex.jpg" class="card-img-top" alt="Nike Hoodie">
+        <div class="card-body text-center">
+          <h5 class="card-title">Jersey Style Unisex</h5>
+          <p class="card-text fw-bold">₱,200</p>
+          <p class="product-desc d-none">Sport-inspired jersey top with breathable fabric and a modern fit, suitable for both men and women.</p>
+          <button class="add-to-cart">Add to Cart</button>
+        </div>
+      </div>
+
+      <div class="product-card card">
+        <i class="bi bi-heart wishlist-icon position-absolute top-0 end-0 m-2"></i>
+        <img src="IMAGES/H&M/H&M Printed Cotton T-Shirt New York Unisex.jpg" class="card-img-top" alt="Nike Hoodie">
+        <div class="card-body text-center">
+          <h5 class="card-title">Printed Cotton T-Shirt New York Unisex</h5>
+          <p class="card-text fw-bold">₱1200</p>
+          <p class="product-desc d-none">
+            Stay comfortable with this soft cotton T-shirt — perfect for casual wear, workouts, and everyday style.</p>
+          <button class="add-to-cart">Add to Cart</button>
+        </div>
+      </div>
+
+      <div class="product-card card">
+        <i class="bi bi-heart wishlist-icon position-absolute top-0 end-0 m-2"></i>
+        <img src="IMAGES/UNIQLO/UNIQLO Womens BOXY RUGGER POLO SHIRT.jpg" class="card-img-top" alt="Nike Hoodie">
+        <div class="card-body text-center">
+          <h5 class="card-title">Womens BOXY RUGGER POLO SHIRT</h5>
+          <p class="card-text fw-bold">₱1200</p>
+          <p class="product-desc d-none">UNIQLO Women’s Boxy Rugger Polo Shirt Sporty yet stylish — this boxy-fit rugger polo blends comfort and casual sophistication.</p>
+          <button class="add-to-cart">Add to Cart</button>
+        </div>
+      </div>
+
+      <div class="product-card card">
+        <i class="bi bi-heart wishlist-icon position-absolute top-0 end-0 m-2"></i>
+        <img src="IMAGES/H&M/H&M Regular-Fit Fine-Knit Polo Shirt Mens.jpg" class="card-img-top" alt="Nike Hoodie">
+        <div class="card-body text-center">
+          <h5 class="card-title">Regular-Fit Fine-Knit Polo Shirt Mens</h5>
+          <p class="card-text fw-bold">₱1200</p> 
+           <p class="product-desc d-none">Polo shirt in a fine knit made from a viscose blend with a collar, button placket, short sleeves and a straight hem.</p>
+          <button class="add-to-cart">Add to Cart</button>
+        </div>
+      </div>
+
+     <div class="product-card card position-relative">
+        <i class="bi bi-heart wishlist-icon position-absolute top-0 end-0 m-2"></i>
+        <img src="IMAGES/CHAMPION/Champion Mens Cotton Max Pullover Hoodie.jpg"class="card-img-top" alt="Champion Hoodie">
+        <div class="card-body text-center">
+          <h5 class="card-title">Mens Cotton Max Pullover Hoodie</h5>
+          <p class="card-text fw-bold">₱1200</p>
+          <p class="product-desc d-none">Heavy, warm, and soft fleece sweatshirt made with a cotton-rich blend and patented low-pill, high-stitch density fabric for durability and comfort.</p>
+          <button class="add-to-cart btn btn-dark">Add to Cart</button>
+        </div>
+      </div>
+
+
+      <div class="product-card card">
+        <i class="bi bi-heart wishlist-icon position-absolute top-0 end-0 m-2"></i>
+        <img src="IMAGES/CHAMPION/Champion Women_s Jacket.jpg" class="card-img-top" alt="Nike Hoodie">
+        <div class="card-body text-center">
+          <h5 class="card-title">Women Jacket</h5>
+          <p class="card-text fw-bold">₱1200</p>
+          <p class="product-desc d-none">Versatile, with popular styles ranging from lightweight, packable windbreakers to insulated, weather-resistant options.</p>
+          <button class="add-to-cart">Add to Cart</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+    <div id="cart-alert" class="cart-alert"></div>
+
+<!---------------FOOOOOTTTTEEEEEEERRRRRRR------------->
+   <section class="footer mt-5">
+      <div class="brand-logos py-4 text-center">
+        <a href="../ONEFIT/NIKE/Nike.html">
+          <img src="../ONEFIT/IMAGES/nikelogo.png" alt="Nike">
+        </a>
+        <a href="../ONEFIT/PUMA/Puma.html">
+          <img src="../ONEFIT/IMAGES/pumslogo.png" alt="Puma">
+        </a>
+        <a href="../ONEFIT/UNIQLO/uniqlo.html">
+          <img src="../ONEFIT/IMAGES/uniqslogo.png" alt="Uniqlo">
+        </a>
+        <a href="../ONEFIT/H&M/h&m.html">
+          <img src="../ONEFIT/IMAGES/H&M BRAND.png" alt="H&M">
+        </a>
+        <a href="../ONEFIT/CHAMPION/champion.html">
+          <img src="../ONEFIT/IMAGES/champlogo.png" alt="Champion">
+        </a>
+      </div>
+
+      <div class="container py-5">
+        <div class="d-flex justify-content-between align-items-center mb-4 flex-wrap">
+          <h5 class="fw-bold mb-2">Let’s Connect</h5>
+          <button class="btn btn-dark">Contact us</button>
+        </div>
+
+        <hr>
+
+        <div class="row mt-4">
+          <div class="col-md-4 mb-3">
+            <h6 class="fw-bold">Navigation</h6>
+            <ul class="list-unstyled">
+              <li><a href="../ONEFIT/index.html" class="footer-link">Home</a></li>
+              <li><a href="../ONEFIT/NIKE/Nike.html" class="footer-link">Products</a></li>
+              <li><a href="../ONEFIT/CART/Cart.html" class="footer-link">View Cart</a></li>
+            </ul>
+          </div>
+
+          <div class="col-md-4 mb-3">
+            <h6 class="fw-bold">Customer Service</h6>
+            <ul class="list-unstyled">
+              <li><a href="#" class="footer-link">Help Center</a></li>
+              <li><a href="#" class="footer-link">Return and Refund</a></li>
+              <li><a href="#" class="footer-link">UNIFIT Cares PH</a></li>
+            </ul>
+          </div>
+
+          <div class="col-md-4 mb-3">
+            <h6 class="fw-bold">Contacts</h6>
+            <p class="mb-1">(123) - 000 - 999</p>
+            <p class="mb-1"><a href="#" class="footer-link">OneFit@gmail.com</a></p>
+            <p class="mb-0">Cebu City, Philippines</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom text-center text-md-start py-3 px-3 d-md-flex justify-content-between align-items-center">
+        <p class="mb-0 small">© 2025 OONEFIT. All rights reserved.</p>
+        <div>
+          <a href="#" class="footer-link me-2">User Terms & Condition</a> |
+          <a href="#" class="footer-link ms-2">Privacy Policy</a>
+        </div>
+      </div>
+  </section>
+
+  <!-------------------MODAL------------------>
+  <div class="modal fade" id="productModal" tabindex="-1" aria-labelledby="productModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-centered">
+      <div class="modal-content border-0 shadow-lg">
+        <div class="modal-header text-white">
+          <h5 class="modal-title" id="productModalLabel">Add to Cart</h5>
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+        </div>
+        <div class="modal-body d-flex flex-column flex-md-row gap-4">
+          <img id="modal-img" src="" class="img-fluid rounded modal-img" alt="Product">
+          <div class="modal-details flex-fill">
+            <h4 id="modal-title" class="fw-bold"></h4>
+            <p id="modal-price" class="text-muted fw-semibold"></p>
+            <p id="modal-description" class="text-secondary small mt-2"></p>
+            
+            <div class="mb-3">
+              <label class="fw-bold d-block mb-1">Color</label>
+              <div class="btn-group" role="group" data-type="color">
+                  <button type="button" class="btn btn-outline-secondary">White</button>
+                  <button type="button" class="btn btn-outline-secondary">Black</button>
+                  <button type="button" class="btn btn-outline-secondary">Gray</button>
+                  <button type="button" class="btn btn-outline-secondary">Khaki</button>
+              </div>
+            </div>
+
+            <div class="mb-3">
+              <label class="fw-bold d-block mb-1">Size</label>
+              <div class="btn-group" role="group" data-type="size">
+                  <button type="button" class="btn btn-outline-secondary">M</button>
+                  <button type="button" class="btn btn-outline-secondary">L</button>
+                  <button type="button" class="btn btn-outline-secondary">XL</button>
+                  <button type="button" class="btn btn-outline-secondary">XXL</button>
+              </div>
+            </div>
+
+            <div class="d-flex align-items-center mb-3">
+              <label class="fw-bold me-3 mb-0">Quantity</label>
+              <button class="btn btn-dark btn-sm me-2" id="decrease">−</button>
+              <span id="quantity" class="fw-semibold">1</span>
+              <button class="btn btn-dark btn-sm ms-2" id="increase">+</button>
+            </div>
+
+            <button id="confirm-add" class="btn btn-dark w-100 mt-2">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+  <script src="../ONEFIT/bootstrap-5.3.8-dist/js/bootstrap.bundle.min.js"></script>
+  <script src="../ONEFIT/script.js"></script>
+  <script src="../js/cart-modal.js"></script>
+</body>
+</html>

@@ -1,0 +1,328 @@
+body {
+  background-color: #f8f9fa;
+  font-family: 'Poppins', sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+.sticky-header {
+  position: sticky;
+  top: 0;
+  z-index: 1050;
+}
+
+.sticky-header header {
+  background-color: #1A2238 !important;
+  color: #fff;
+}
+
+.brand-name {
+  font-size: 3rem;
+  font-family: 'Bebas Neue', sans-serif;
+  margin: 0;
+}
+
+.one {
+  color: #ffffff;
+  font-weight: 600;
+}
+
+.fit {
+  color: #808080;
+  font-weight: 600;
+}
+
+.sticky-header .nav {
+  background-color: #fff;
+  border-bottom: 1px solid #ddd;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+}
+
+.nav-link {
+  color: #000 !important;
+  font-weight: 600;
+  transition: color 0.3s ease;
+}
+
+.nav-link:hover {
+  color: #1A2238 !important;
+}
+
+.cart-container {
+  position: absolute;
+  top: 0;
+  right: 0;
+  margin: 15px 25px;
+}
+
+.cart-icon {
+  width: 32px;
+  height: 32px;
+}
+
+.cart-count {
+  background: red;
+  color: white;
+  border-radius: 50%;
+  padding: 2px 7px;
+  font-size: 12px;
+  position: absolute;
+  top: -8px;
+  right: -8px;
+}
+
+.wishlist-container {
+  display: flex;
+  flex-direction: row;    
+  flex-wrap: wrap;        
+  justify-content: flex-start; 
+  gap: 1rem;             
+  padding: 2rem;
+}
+.wishlist-card-wrapper {
+  flex: 0 0 230px; 
+}
+
+.wishlist-card {
+  width: 230px;
+  border: none;
+  border-radius: 10px;
+  overflow: hidden;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+  background: #f8f9fa; 
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.08);
+  margin: 10px;
+}
+
+.wishlist-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.12);
+}
+
+.wishlist-card img {
+  width: 100%;
+  height: auto;
+  max-height: 200px;
+  object-fit: contain;  
+  border-top-left-radius: 10px;
+  border-top-right-radius: 10px;
+}
+
+.wishlist-card .card-body {
+  padding: 0.7rem;
+}
+
+.wishlist-card .card-title {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #1A2238;
+  text-align: center;
+  margin-bottom: 0.3rem;
+}
+
+.wishlist-card .text-muted {
+  font-size: 0.85rem;
+  color: #555 !important;
+  text-align: center;
+}
+
+.wishlist-card .text-secondary {
+  font-size: 0.75rem;
+  color: #777 !important;
+  text-align: center;
+  margin-bottom: 0.5rem;
+}
+
+.wishlist-card .btn {
+  padding: 0.25rem 0.6rem;
+  font-size: 0.75rem;
+}
+
+.wishlist-card .card-body .description {
+  display: none; 
+}
+
+.btn-move {
+  background-color: #000;
+  color: #fff;
+  border-radius: 30px;
+  padding: 6px 14px;
+  font-weight: 500;
+  transition: background 0.3s ease;
+}
+
+.btn-move:hover {
+  background-color: #333;
+}
+
+.btn-remove {
+  color: #dc3545;
+  border: 1px solid #dc3545;
+  border-radius: 30px;
+  padding: 6px 14px;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.btn-remove:hover {
+  background-color: #dc3545;
+  color: #fff;
+}
+.btn-move{
+ background-color: #1A2238;
+}
+
+.wishlist-btn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: gray;
+  font-size: 1.4rem;
+  transition: color 0.3s;
+}
+
+.wishlist-btn.active i {
+  color: red;
+}
+
+.wishlist-alert {
+  position: fixed;
+  top: 20px;
+  right: -300px;
+  background: #000;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 20px;
+  font-weight: 500;
+  z-index: 9999;
+  opacity: 0.9;
+  transition: right 0.3s ease;
+}
+
+.wishlist-alert.show {
+  right: 20px;
+}
+
+@keyframes fadeInOut {
+  0% {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  10%, 90% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+  100% {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+}
+
+.product-card {
+  width: 280px;
+  margin: 20px;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+@media (max-width: 768px) {
+  .wishlist-container {
+    padding: 1rem;
+  }
+
+  .brand-name {
+    font-size: 2.2rem;
+  }
+
+  .cart-container {
+    margin: 10px 15px;
+  }
+}
+
+.modal-content {
+  border-radius: 15px;
+  background-color: #f9f9f9;
+  border: none;
+  box-shadow: 0 4px 25px rgba(0, 0, 0, 0.25);
+}
+
+#modal-description {
+  font-size: 0.95rem;
+  line-height: 1.5;
+  color: #555;
+  margin-bottom: 1rem;
+}
+
+
+.modal-header {
+  border: none;
+  background-color: #1A2238 !important;
+  border-top-left-radius: 15px;
+  border-top-right-radius: 15px;
+}
+
+.modal-title {
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+
+.modal-body img {
+  max-width: 250px;
+  border-radius: 10px;
+  object-fit: cover;
+}
+.modal-details {
+  flex: 1;
+}
+
+.btn-outline-secondary {
+  border-width: 1.5px;
+  transition: all 0.2s ease-in-out;
+}
+.color-btn.active,
+.size-btn.active {
+  background-color: #1A2238;
+  color: white;
+}
+
+.color-btn,
+.size-btn {
+  margin-right: 5px;
+}
+
+.btn-group .color-btn,
+.btn-group .size-btn {
+  border-radius: 5px !important;
+} 
+
+.btn-outline-secondary.active,
+.btn-outline-secondary:focus,
+.btn-outline-secondary:hover {
+  background-color: #212529;
+  color: white;
+  border-color: #212529;
+}
+
+
+#confirm-add {
+  background-color: #1A2238;
+  border: none;
+  transition: 0.3s ease;
+  font-weight: 600;
+  padding: 10px 0;
+  border-radius: 8px;
+}
+
+#confirm-add:hover {
+  background-color: #000;
+}
+
+/*Quantity Buttons */
+#increase,
+#decrease {
+  width: 32px;
+  height: 32px;
+  border-radius: 6px;
+  font-weight: bold;
+  background-color: #1A2238;
+}

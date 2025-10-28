@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cart | OneFit</title>
+
+  <link rel="stylesheet" href="../bootstrap-5.3.8-dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="../CART/cartstyle.css">
+</head>
+<body>
+
+    <header class="text-center py-3 position-relative">
+        <a href="../index.html" class="text-decoration-none">
+        <h1 class="brand-name m-0">
+            <span class="one">ONE</span><span class="fit">FIT</span>
+        </h1>
+        </a>
+    </header>
+
+  <ul class="nav justify-content-center border-bottom py-2 bg-white shadow-sm">
+      <li class="nav-item"><a class="nav-link text-dark fw-semibold" href="../index.html">HOME</a></li>
+      <li class="nav-item"><a class="nav-link text-dark fw-semibold" href="../NIKE/Nike.html">PRODUCT</a></li>
+      <li class="nav-item"><a class="nav-link text-dark fw-semibold" href="../CART/cart.html">VIEWCART</a></li>
+      <li class="nav-item"><a class="nav-link text-dark fw-semibold" href="../WISHLIST/wishlist.html">WISHLIST</a></li>
+  </ul>
+
+  <div class="container-fluid py-4">
+    <div class="row">
+      
+      <div class="col-lg-7 px-4 mb-4 mb-lg-0">
+        <h5 class="fw-bold mb-3">Your Cart</h5>
+
+        <div class="cart-items overflow-auto border rounded p-3 bg-white" style="max-height: 70vh;">
+          
+        </div>
+      </div>
+
+      <!-- Order Summary -->
+      <div class="col-lg-5">
+        <div class="bg-light p-4 rounded shadow-sm sticky-top" style="top: 20px;">
+          <h5 class="fw-bold mb-3">Order Summary</h5>
+
+          <div class="d-flex justify-content-between mb-2">
+            <span>Subtotal:</span>
+            <span id="subtotal">₱ 0</span>
+          </div>
+           <div class="d-flex justify-content-between mb-2">
+            <span>Delivery Fee:</span>
+            <span id="subtotal">₱ 80</span>
+          </div>
+          <div class="d-flex justify-content-between fw-bold mb-4 border-top pt-2">
+            <span>Total:</span>
+            <span id="total">₱ 0</span>
+          </div>
+
+          <h6 class="fw-bold mb-3">Payment Method</h6>
+
+            <div class="payment-method p-2">
+              <div class="form-check d-flex align-items-center justify-content-between mb-3 p-2 rounded method-option">
+                <div class="d-flex align-items-center">
+                  <img src="../IMAGES/codicon.png" alt="COD" class="payment-icon me-2">
+                  <label class="form-check-label fw-semibold" for="cod">
+                    Cash On Delivery
+                  </label>
+                </div>
+                <input class="form-check-input ms-2" type="radio" name="payment" id="cod" checked>
+              </div>
+
+              <div class="form-check d-flex align-items-center justify-content-between p-2 rounded method-option">
+                <div class="d-flex align-items-center">
+                  <img src="../IMAGES/debitcard.png" alt="Card" class="payment-icon me-2">
+                  <label class="form-check-label fw-semibold" for="card">
+                    Add Credit / Debit Card
+                  </label>
+                </div>
+                <input class="form-check-input ms-2" type="radio" name="payment" id="card">
+              </div>
+            </div>
+
+          <button id="placeOrderBtn" class="btn btn-dark w-100 py-2 fw-semibold">Place Order</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+<!--------FOOTER-------->
+  <section class="footer mt-5">
+      <div class="brand-logos py-4 text-center">
+        <a href="../NIKE/Nike.html">
+          <img src="../IMAGES/nikelogo.png" alt="Nike">
+        </a>
+        <a href="../PUMA/Puma.html">
+          <img src="../IMAGES/pumslogo.png" alt="Puma">
+        </a>
+        <a href="../UNIQLO/uniqlo.html">
+          <img src="../IMAGES/uniqslogo.png" alt="Uniqlo">
+        </a>
+        <a href="../H&M/h&m.html">
+          <img src="../IMAGES/H&M BRAND.png" alt="H&M">
+        </a>
+        <a href="..CHAMPION/champion.html">
+          <img src="../IMAGES/champlogo.png" alt="Champion">
+        </a>
+      </div>
+
+      <div class="container py-5">
+        <div class="d-flex justify-content-between align-items-center mb-4 flex-wrap">
+          <h5 class="fw-bold mb-2">Let’s Connect</h5>
+          <button class="btn btn-dark">Contact us</button>
+        </div>
+
+        <hr>
+
+        <div class="row mt-4">
+          <div class="col-md-4 mb-3">
+            <h6 class="fw-bold">Navigation</h6>
+            <ul class="list-unstyled">
+              <li><a href="../index.html" class="footer-link">Home</a></li>
+              <li><a href="../NIKE/Nike.html" class="footer-link">Products</a></li>
+              <li><a href="../CART/Cart.html" class="footer-link">View Cart</a></li>
+            </ul>
+          </div>
+
+          <div class="col-md-4 mb-3">
+            <h6 class="fw-bold">Customer Service</h6>
+            <ul class="list-unstyled">
+              <li><a href="#" class="footer-link">Help Center</a></li>
+              <li><a href="#" class="footer-link">Return and Refund</a></li>
+              <li><a href="#" class="footer-link">UNIFIT Cares PH</a></li>
+            </ul>
+          </div>
+
+          <div class="col-md-4 mb-3">
+            <h6 class="fw-bold">Contacts</h6>
+            <p class="mb-1">(123) - 000 - 999</p>
+            <p class="mb-1"><a href="#" class="footer-link">OneFit@gmail.com</a></p>
+            <p class="mb-0">Cebu City, Philippines</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom text-center text-md-start py-3 px-3 d-md-flex justify-content-between align-items-center">
+        <p class="mb-0 small">© 2025 OONEFIT. All rights reserved.</p>
+        <div>
+          <a href="#" class="footer-link me-2">User Terms & Condition</a> |
+          <a href="#" class="footer-link ms-2">Privacy Policy</a>
+        </div>
+      </div>
+  </section>
+
+  <!---modaaal-->
+
+  <div class="modal fade" id="orderSuccessModal" tabindex="-1" aria-labelledby="orderSuccessLabel" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content text-center p-4 border-0 rounded-4 shadow">
+      <div class="modal-body">    
+        <img src="../IMAGES/ordericon.png" alt="Order Success" width="120" class="mb-3"> 
+        <h4 class="fw-bold mb-2 text-dark">Thanks for Ordering!</h4>
+        <p class="text-muted mb-4">Your order has been successfully placed. We’ll prepare it shortly.</p>
+
+        <button type="button" class="btn btn-dark w-50 fw-semibold" data-bs-dismiss="modal">OK</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+  <script src="../bootstrap-5.3.8-dist/js/bootstrap.bundle.min.js"></script>
+  <script src="../CART/cartscript.js"></script>
+</body>
+</html>
