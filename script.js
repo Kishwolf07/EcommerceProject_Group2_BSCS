@@ -13,7 +13,7 @@ document.addEventListener("DOMContentLoaded", () => {
   const alertBox = document.getElementById("cart-alert");
 
   let currentQty = 1;
-  let selectedColor = null;
+  let selectedColor = null; 
   let selectedSize = null;
   let basePrice = 0;
   let alertTimeout;
